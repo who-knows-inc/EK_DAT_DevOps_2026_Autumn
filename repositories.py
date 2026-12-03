@@ -24,7 +24,7 @@ GROUP_REPOS = [
         "gitLinks": ["https://github.com/WeKnowXD/WeKnowXD_Project"],
         "backend": "https://weknowxd.wtf/",
         "frontend": "https://weknowxd.wtf/",
-        "monitoring": "",
+        "monitoring": "http://20.0.27.53:8080/",
         "stack": ["Go", "Go Standard Library", "SQLite3"],
         "documentation": ["https://github.com/WeKnowXD/WeKnowXD_Doc"],
         "sla": "",
