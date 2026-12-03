@@ -46,15 +46,13 @@ GROUP_REPOS = [
     "gitLinks": ["https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho"],
     "backend": "https://whoknows.swag.dk/",
     "frontend": "https://whoknows.swag.dk/",
-    "monitoring": "",
+    "monitoring": "http://whoknows.swag.dk/grafana",
     "stack": [
         "Go", 
         "Go Standard Library", 
         "SQLite3"
         ],
-    "documentation": [
-        "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/blob/main/backend/docs/swagger.json"
-        ],
+    "documentation": "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/blob/main/backend/docs/swagger.json",
     "sla": "",
     },
     {
