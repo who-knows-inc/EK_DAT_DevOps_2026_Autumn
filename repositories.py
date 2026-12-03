@@ -46,15 +46,13 @@ GROUP_REPOS = [
     "gitLinks": ["https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho"],
     "backend": "https://whoknows.swag.dk/",
     "frontend": "https://whoknows.swag.dk/",
-    "monitoring": "",
+    "monitoring": "http://whoknows.swag.dk/grafana",
     "stack": [
         "Go", 
         "Go Standard Library", 
         "SQLite3"
         ],
-    "documentation": [
-        "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/blob/main/backend/docs/swagger.json"
-        ],
+    "documentation": "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/blob/main/backend/docs/swagger.json",
     "sla": "",
     },
     {
@@ -62,7 +60,7 @@ GROUP_REPOS = [
         "gitLinks": ["https://github.com/GenZM0nks/AscendingMonk"],
         "backend": "https://ascendingmonk.dk",
         "frontend": "https://ascendingmonk.dk",
-        "monitoring": "",
+        "monitoring": "https://prudentzeppelin598.grafana.net/public-dashboards/990fb8f5922440a09c04e01b857f564f",
         "stack": ["Go", "Go Standard Library", "sqlite3" "swag", "revive", "Super-Linter"],
         "documentation": ["https://github.com/GenZM0nks/AscendingMonk/blob/main/docs/swagger.yaml"],
         "sla": "",
@@ -83,8 +81,8 @@ GROUP_REPOS = [
     "backend": "https://whoknows-gruppe2.dk/",
     "frontend": "https://whoknows-gruppe2.dk/",
     "monitoring": "https://dreamycaravan440.grafana.net/public-dashboards/37e50f266f314afa9bb21bf85f9115dc",
-    "stack": ["Go", "Gin", "SQLite", "Docker"],
-    "documentation": [],
+    "stack": ["Go", "Gin", "PostgreSQL", "Docker"],
+    "documentation": ["https://github.com/devops-gruppe-2/search-engine/blob/main/README.md"],
     "sla": "",
 },
 ]
