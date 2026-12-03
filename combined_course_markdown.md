@@ -8515,7 +8515,7 @@ https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-O
 
 ---
 
-# SBOMs (Software Bill of Materials)
+# SBOM (Software Bill of Materials)
 
 A machine-readable list of every component in your system. Required in the EU by the [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) from December 2027.
 
