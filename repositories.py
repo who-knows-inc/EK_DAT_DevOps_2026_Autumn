@@ -52,7 +52,10 @@ GROUP_REPOS = [
         "Go Standard Library", 
         "SQLite3"
         ],
-    "documentation": "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/blob/main/backend/docs/swagger.json",
+    "documentation": [
+        "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/tree/dev/Docs",
+        "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/blob/main/backend/docs/swagger.json"
+    ],
     "sla": "",
     },
     {
