@@ -31,7 +31,7 @@ You could use the voting feature to vote for the ORM and migration tool you woul
 
 The problem with PostgreSQL and other databases is that they take up a lot of resources on the VM if placed with the rest of the application. 
 
-There are many ways to solve this issue. You *are* allowed to use a managed database service.
+There are many ways to solve this issue. You are **NOT** allowed to use a managed database service.
 
 But your solution should consider not only scalability but also cost.
 
