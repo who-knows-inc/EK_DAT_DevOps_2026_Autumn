@@ -14,7 +14,7 @@ GROUP_REPOS = [
         "gitLinks": ["https://github.com/visionJAMx/whoknows"],
         "backend": "https://whoknowsjamx.dk/",
         "frontend": "https://whoknowsjamx.dk/",
-        "monitoring": "",
+        "monitoring": "https://admin.mavirgil.com/",
         "stack": ["Go", "Gin", "Postgres"],
         "documentation": ["https://github.com/visionJAMx/whoknows/blob/dev/README.md"],
         "sla": "",
