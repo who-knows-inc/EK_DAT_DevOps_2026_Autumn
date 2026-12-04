@@ -65,7 +65,7 @@ GROUP_REPOS = [
         "frontend": "https://ascendingmonk.dk",
         "monitoring": "https://prudentzeppelin598.grafana.net/public-dashboards/990fb8f5922440a09c04e01b857f564f",
         "stack": ["Go", "Go Standard Library", "sqlite3" "swag", "revive", "Super-Linter"],
-        "documentation": ["https://github.com/GenZM0nks/AscendingMonk/blob/main/docs/swagger.yaml"],
+        "documentation": ["https://github.com/GenZM0nks/AscendingMonk/tree/main/docs"],
         "sla": "",
     },
     {
