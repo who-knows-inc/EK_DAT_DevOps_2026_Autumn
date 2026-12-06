@@ -34,9 +34,9 @@ function strip_prompt_characters_from_paste() {
 zle -N bracketed-paste strip_prompt_characters_from_paste
 ```
 
-**Test**: `printf '  $ echo one\n    echo indented' | pbcopy`.
+**Test**: `printf '  $ echo one\n    echo indented' | pbcopy`. Then paste.
 
-**Expect**: Paste and see `echo one` and `    echo indented`.
+**Expect**: `echo one` and `    echo indented`.
 
 ---
 
