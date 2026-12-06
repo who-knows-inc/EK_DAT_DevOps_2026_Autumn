@@ -5,10 +5,12 @@ Why: When pasting commands from markdown, the prompt character `$` should never 
 
 Solutions:
 
-- Zsh: strips on paste.
-- Bash: strips on Enter.
-- Git Bash: strips on Enter.
-- Windows PowerShell: strips on Enter.
+| Shell              | Strips on |
+|--------------------|-----------|
+| Zsh                | Paste     |
+| Bash               | Enter     |
+| Git Bash           | Enter     |
+| Windows PowerShell | Enter     |
 
 ---
 
