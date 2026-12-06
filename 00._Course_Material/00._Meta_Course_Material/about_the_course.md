@@ -52,6 +52,15 @@ Therefore, feel free to deviate from the tutorials if you found a better way. Yo
 
 ---
 
+## Automatically Strip Prompt Characters (`$`)
+
+In the tutorials and course material the prompt character `$` will appear to indicate commands to be executed in the terminal.
+
+[Here is a guide](./strip_prompt_characters.md) for how to automatically strip them.
+
+
+---
+
 ## Assignments
 
 Assignments aim to follow this structure:
