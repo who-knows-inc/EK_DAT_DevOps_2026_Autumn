@@ -50,7 +50,7 @@ GROUP_REPOS = [
     "stack": [
         "Go", 
         "Go Standard Library", 
-        "SQLite3"
+        "PostgreSQL"
         ],
     "documentation": [
         "https://github.com/JacobMagnusBardieAnoep/WhoKnowsWho/tree/dev/Docs",
