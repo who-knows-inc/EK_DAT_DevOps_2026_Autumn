@@ -5,9 +5,9 @@ GROUP_REPOS = [
         "backend": "https://jomsearch.dk/",
         "frontend": "https://jomsearch.dk/",
         "monitoring": "",
-        "stack": ["go", "SQLite"],
-        "documentation": [],
-        "sla": "",
+        "stack": ["Go", "Go Standard Library", "PostgreSQL"],
+        "documentation": ["https://github.com/JOMS-inc/JOMSearch/blob/main/README.md"],
+        "sla": "https://github.com/JOMS-inc/JOMSearch/blob/main/SLA.md",
     },
     {
         "name": "visionJAMx",
