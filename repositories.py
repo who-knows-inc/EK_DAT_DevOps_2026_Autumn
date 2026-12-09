@@ -4,7 +4,7 @@ GROUP_REPOS = [
         "gitLinks": ["https://github.com/JOMS-inc/JOMSearch.git"],
         "backend": "https://jomsearch.dk/",
         "frontend": "https://jomsearch.dk/",
-        "monitoring": "",
+        "monitoring": "https://jomsearch.dk/grafana/d/jomsearch-usage",
         "stack": ["Go", "Go Standard Library", "PostgreSQL"],
         "documentation": ["https://github.com/JOMS-inc/JOMSearch/blob/main/README.md"],
         "sla": "https://github.com/JOMS-inc/JOMSearch/blob/main/SLA.md",
