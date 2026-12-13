@@ -86,6 +86,6 @@ GROUP_REPOS = [
     "monitoring": "https://monitoring.whoknows-gruppe2.dk/",
     "stack": ["Go", "Gin", "PostgreSQL", "Docker"],
     "documentation": ["https://github.com/devops-gruppe-2/search-engine/blob/main/README.md"],
-    "sla": "",
+    "sla": "https://github.com/devops-gruppe-2/search-engine/blob/main/docs/sla.md",
 },
 ]
