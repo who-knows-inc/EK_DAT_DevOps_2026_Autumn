@@ -20,18 +20,19 @@ Add to the end of `.zshrc`:
 
 ```zsh
 function strip_prompt_characters_from_paste() {
-  local pasted_text line
+  local line
   local -a cleaned_lines
-  zle .bracketed-paste pasted_text
 
-  for line in "${(@f)pasted_text}"; do
+  for line in "${(@f)PASTED}"; do
     [[ $line =~ '^[[:blank:]]*\$ (.*)$' ]] && line=$match[1]
     cleaned_lines+=("$line")
   done
 
-  LBUFFER+="${(F)cleaned_lines}"
+  PASTED="${(F)cleaned_lines}"
 }
-zle -N bracketed-paste strip_prompt_characters_from_paste
+autoload -Uz bracketed-paste-magic
+zle -N bracketed-paste bracketed-paste-magic
+zstyle :bracketed-paste-magic paste-init strip_prompt_characters_from_paste
 ```
 
 **Test**: `printf '  $ echo one\n    echo indented' | pbcopy`. Then paste.
