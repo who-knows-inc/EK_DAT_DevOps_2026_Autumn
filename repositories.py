@@ -88,4 +88,14 @@ GROUP_REPOS = [
     "documentation": ["https://github.com/devops-gruppe-2/search-engine/blob/main/README.md"],
     "sla": "",
 },
+    {
+        "name": "ArmyOfDevOps",
+        "gitLinks": ["https://github.com/ArmyOfDevOps/whoknows_search_engine"],
+        "backend": "",
+        "frontend": "",
+        "monitoring": "",
+        "stack": [],
+        "documentation": [],
+        "sla": "",
+    },
 ]
