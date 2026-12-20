@@ -83,9 +83,9 @@ GROUP_REPOS = [
     "gitLinks": ["https://github.com/devops-gruppe-2/search-engine"],
     "backend": "https://whoknows-gruppe2.dk/",
     "frontend": "https://whoknows-gruppe2.dk/",
-    "monitoring": "https://whoknows-gruppe2.dk/grafana/",
+    "monitoring": "https://monitoring.whoknows-gruppe2.dk/",
     "stack": ["Go", "Gin", "PostgreSQL", "Docker"],
     "documentation": ["https://github.com/devops-gruppe-2/search-engine/blob/main/README.md"],
-    "sla": "",
+    "sla": "https://github.com/devops-gruppe-2/search-engine/blob/main/docs/sla.md",
 },
 ]
