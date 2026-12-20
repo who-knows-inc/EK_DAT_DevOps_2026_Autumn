@@ -25,9 +25,9 @@ GROUP_REPOS = [
         "backend": "https://weknowxd.wtf/",
         "frontend": "https://weknowxd.wtf/",
         "monitoring": "http://20.0.27.53:8080/",
-        "stack": ["Go", "Go Standard Library", "SQLite3"],
+        "stack": ["Go", "Go Standard Library", "PostgreSQL"],
         "documentation": ["https://github.com/WeKnowXD/WeKnowXD_Doc"],
-        "sla": "",
+        "sla": "https://github.com/WeKnowXD/WeKnowXD_Doc/blob/main/Project/SLA.md",
     }, 
 
     {
