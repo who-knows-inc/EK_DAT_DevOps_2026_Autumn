@@ -36,9 +36,9 @@ GROUP_REPOS = [
         "backend": "https://maxi-knows.dk",
         "frontend": "https://maxi-knows.dk",
         "monitoring": "https://maxi-knows.dk/grafana/d/ad22a25c-8636-4298-a409-25c91cc53c15/maxi-knows-monitoring",
-        "stack": ["Go", "Go Standard Library", "SQLite"],
+        "stack": ["Go", "Go Standard Library", "PostgreSQL"],
         "documentation": ["https://github.com/maxiknows/maxi-knows/tree/main/docs"],
-        "sla": "https://github.com/maxiknows/maxi-knows/blob/main/docs/Sla.md",
+        "sla": "https://github.com/maxiknows/maxi-knows/blob/main/docs/sla.md",
     },
     
     {
